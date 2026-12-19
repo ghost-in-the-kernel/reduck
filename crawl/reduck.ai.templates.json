@@ -1,0 +1,3336 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://reduck.ai/",
+  "origin": "https://reduck.ai",
+  "pagesRead": 138,
+  "menu": [
+    {
+      "to": "https://reduck.ai/explore/scripts",
+      "href": "/explore/scripts",
+      "text": "Scripts",
+      "region": "header",
+      "seenOn": "https://reduck.ai/",
+      "template": "explore-scripts"
+    },
+    {
+      "to": "https://reduck.ai/pricing",
+      "href": "/pricing",
+      "text": "Pricing",
+      "region": "header",
+      "seenOn": "https://reduck.ai/",
+      "template": "pricing"
+    },
+    {
+      "to": "https://reduck.ai/form",
+      "href": "/form",
+      "text": "Talk to us",
+      "region": "header",
+      "seenOn": "https://reduck.ai/",
+      "template": "form"
+    },
+    {
+      "to": "https://reduck.ai/home",
+      "href": "/home",
+      "text": "Get started for free",
+      "seenOn": "https://reduck.ai/",
+      "landsOn": "https://reduck.ai/signin?redirect_to=%2Fhome",
+      "template": null
+    },
+    {
+      "to": "https://reduck.ai/use-cases",
+      "href": "/use-cases",
+      "text": "Use cases",
+      "region": "footer",
+      "seenOn": "https://reduck.ai/",
+      "template": "use-cases"
+    },
+    {
+      "to": "https://reduck.ai/browser-automation/claude",
+      "href": "/browser-automation/claude",
+      "text": "Claude",
+      "region": "footer",
+      "seenOn": "https://reduck.ai/",
+      "template": "browser-automation"
+    },
+    {
+      "to": "https://reduck.ai/browser-automation/codex",
+      "href": "/browser-automation/codex",
+      "text": "Codex",
+      "region": "footer",
+      "seenOn": "https://reduck.ai/",
+      "template": "browser-automation"
+    },
+    {
+      "to": "https://reduck.ai/browser-automation/chatgpt",
+      "href": "/browser-automation/chatgpt",
+      "text": "ChatGPT",
+      "region": "footer",
+      "seenOn": "https://reduck.ai/",
+      "template": "browser-automation"
+    },
+    {
+      "to": "https://reduck.ai/browser-automation/openclaw",
+      "href": "/browser-automation/openclaw",
+      "text": "OpenClaw",
+      "region": "footer",
+      "seenOn": "https://reduck.ai/",
+      "template": "browser-automation"
+    },
+    {
+      "to": "https://reduck.ai/browser-automation/hermes",
+      "href": "/browser-automation/hermes",
+      "text": "Hermes",
+      "region": "footer",
+      "seenOn": "https://reduck.ai/",
+      "template": "browser-automation"
+    },
+    {
+      "to": "https://reduck.ai/terms-of-service",
+      "href": "/terms-of-service",
+      "text": "Terms of service",
+      "region": "footer",
+      "seenOn": "https://reduck.ai/",
+      "template": "terms-of-service"
+    },
+    {
+      "to": "https://reduck.ai/privacy-policy",
+      "href": "/privacy-policy",
+      "text": "Privacy policy",
+      "region": "footer",
+      "seenOn": "https://reduck.ai/",
+      "template": "privacy-policy"
+    },
+    {
+      "to": "https://reduck.ai/",
+      "href": "/",
+      "text": "Homepage",
+      "region": "header",
+      "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://reduck.ai/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "We make agents use the web fast and reliably | Reduck",
+      "sharedHeadings": [
+        "We make agents use the webfast and reliably",
+        "Agents are slow and hallucinate when using a browser.",
+        "With Reduck MCP, agents learn sites as scripts.",
+        "Scripts are then used for fast and accurate results.",
+        "Better, faster, cheaper.",
+        "No hallucinations",
+        "3x faster",
+        "3x fewer tokens",
+        "What our users say. Hours of manual browser work, reduced to minutes.",
+        "Featured use cases. Real tasks, done in one prompt.",
+        "Stay up to date on Twitter",
+        "Find and qualify LinkedIn leads",
+        "Download every missing invoice",
+        "Search Amazon products with review checks",
+        "Search your Discord DMs and servers",
+        "Track your brand visibility in Claude and ChatGPT",
+        "Pick your plan. Start free, scale up as you run more.",
+        "Starter",
+        "Pro",
+        "Max",
+        "Enterprise",
+        "FAQ",
+        "Reduck lets your agent focus on thinking, not clicking",
+        "Product",
+        "Agents",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "use-case",
+          "count": 3,
+          "example": {
+            "from": "https://reduck.ai/",
+            "to": "https://reduck.ai/use-cases/saas-invoice-retrieval-tracking",
+            "href": "/use-cases/saas-invoice-retrieval-tracking",
+            "text": "Use case SaaS invoice retrieval"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "AI agents Claude, Codex, ChatGPT"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='AI agents Claude, Codex, ChatGPT']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Your code Apps, crons, backends"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Your code Apps, crons, backends']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Workflows n8n"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Workflows n8n']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "MCP Create and run scripts from your agent"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'MCP Create and run scripts from your')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "CLI Run scripts from a terminal"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='CLI Run scripts from a terminal']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "SDK Run scripts from TypeScript"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='SDK Run scripts from TypeScript']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "n8n node Drop it in any workflow"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='n8n node Drop it in any workflow']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Your browser For sites where you are signed in"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Your browser For sites where you are')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Cloud browser For 24/7 runs, many in parallel"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Cloud browser For 24/7 runs, many in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Who is Reduck for?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Who is Reduck for?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"AI at build, code at run\" mean?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"AI at build, code at run\"')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why generate a script instead of running an AI agent ever..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why generate a script instead of running')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Websites change all the time, won't my script break?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Websites change all the time, won't my\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can Reduck automate sites that require a login?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can Reduck automate sites that require a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Reduck work only with Claude Code?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does Reduck work only with Claude Code?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is Reduck different from Apify?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How is Reduck different from Apify?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "use-case",
+      "name": "UseCasePage",
+      "urlPatterns": [
+        "/use-cases/*"
+      ],
+      "pages": [
+        "https://reduck.ai/use-cases/track-brand-visibility-in-claude",
+        "https://reduck.ai/use-cases/discord-auto-reply",
+        "https://reduck.ai/use-cases/careers-page-job-alerts",
+        "https://reduck.ai/use-cases/how-to-find-x-twitter-users-by-bio-keywords",
+        "https://reduck.ai/use-cases/instagram-comment-to-dm",
+        "https://reduck.ai/use-cases/best-way-to-search-discord-with-ai",
+        "https://reduck.ai/use-cases/automate-reddit",
+        "https://reduck.ai/use-cases/linkedin-profile-url-finder",
+        "https://reduck.ai/use-cases/brand24-alternatives",
+        "https://reduck.ai/use-cases/reddit-bot-rules-ai-agents",
+        "https://reduck.ai/use-cases/invoicefetcher-alternative",
+        "https://reduck.ai/use-cases/hermes-agent-telegram-personal-account",
+        "https://reduck.ai/use-cases/ai-tool-invoices",
+        "https://reduck.ai/use-cases/track-customer-job-changes-linkedin",
+        "https://reduck.ai/use-cases/delete-all-discord-messages",
+        "https://reduck.ai/use-cases/x-bookmarks-mcp",
+        "https://reduck.ai/use-cases/linkedin-lead-generation",
+        "https://reduck.ai/use-cases/export-linkedin-connection-requests",
+        "https://reduck.ai/use-cases/reddit-lead-generation",
+        "https://reduck.ai/use-cases/telegram-keyword-alerts",
+        "https://reduck.ai/use-cases/google-sheets-mcp",
+        "https://reduck.ai/use-cases/catch-up-on-discord-server",
+        "https://reduck.ai/use-cases/export-luma-guest-list",
+        "https://reduck.ai/use-cases/export-linkedin-saved-posts",
+        "https://reduck.ai/use-cases/x-narrative-tracker",
+        "https://reduck.ai/use-cases/schedule-discord-messages-without-a-bot",
+        "https://reduck.ai/use-cases/f5bot-alternatives",
+        "https://reduck.ai/use-cases/how-to-withdraw-pending-linkedin-invitations",
+        "https://reduck.ai/use-cases/download-cursor-invoices",
+        "https://reduck.ai/use-cases/bulk-delete-discord-messages",
+        "https://reduck.ai/use-cases/best-linkedin-mcp-servers",
+        "https://reduck.ai/use-cases/export-x-twitter-dms",
+        "https://reduck.ai/use-cases/saas-invoice-retrieval-tracking",
+        "https://reduck.ai/use-cases/google-flights-price-alerts",
+        "https://reduck.ai/use-cases/download-invoices-with-claude",
+        "https://reduck.ai/use-cases/export-telegram-chat-history",
+        "https://reduck.ai/use-cases/zillow-rental-alerts",
+        "https://reduck.ai/use-cases/ai-agent-read-and-reply-discord-messages",
+        "https://reduck.ai/use-cases/gummysearch-alternatives",
+        "https://reduck.ai/use-cases/best-ai-overview-tracking-tools",
+        "https://reduck.ai/use-cases/youtube-channel-analyzer",
+        "https://reduck.ai/use-cases/best-ai-tools-linkedin-post-analytics",
+        "https://reduck.ai/use-cases/export-x-analytics",
+        "https://reduck.ai/use-cases/linkedin-api-alternatives",
+        "https://reduck.ai/use-cases/download-notion-invoices",
+        "https://reduck.ai/use-cases/facebook-marketplace-mcp",
+        "https://reduck.ai/use-cases/best-reddit-brand-monitoring-tools",
+        "https://reduck.ai/use-cases/facebook-group-lead-generation-tools",
+        "https://reduck.ai/use-cases/reddit-brand-monitoring",
+        "https://reduck.ai/use-cases/best-reddit-lead-generation-tools",
+        "https://reduck.ai/use-cases/invoice-radar-alternative",
+        "https://reduck.ai/use-cases/usergems-alternatives"
+      ],
+      "repeated": true,
+      "knownUrls": 156,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Scripts used",
+        "FAQ",
+        "Similar use cases",
+        "Start building not clicking",
+        "Product",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "explore-scripts-reduck",
+          "count": 115,
+          "example": {
+            "from": "https://reduck.ai/use-cases/track-brand-visibility-in-claude",
+            "to": "https://reduck.ai/explore/scripts/reduck/claude.ai/ask",
+            "href": "/explore/scripts/reduck/claude.ai/ask",
+            "text": "Ask Claude on claude.ai Claude"
+          }
+        },
+        {
+          "template": "use-case",
+          "count": 47,
+          "example": {
+            "from": "https://reduck.ai/use-cases/track-brand-visibility-in-claude",
+            "to": "https://reduck.ai/use-cases/reddit-brand-monitoring",
+            "href": "/use-cases/reddit-brand-monitoring",
+            "text": "Reddit brand monitoring"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 52,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy prompt"
+          ],
+          "region": "header",
+          "xpath": "//button[@aria-label='Copy prompt']",
+          "stability": "Strong",
+          "pages": 52,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I track my brand visibility in Claude?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I track my brand visibility in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it track ChatGPT too?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does it track ChatGPT too?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why do the searches matter more than the prompt?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why do the searches matter more than the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is the difference between Claude's standard and exte..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"What is the difference between Claude's\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I do this with the Claude API or the OpenAI API?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I do this with the Claude API or the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will the answer be the same every day?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Will the answer be the same every day?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does the account's memory change the answer?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Does the account's memory change the\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I keep the results in my own database?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I keep the results in my own')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is it different from Rankability, LLM Pulse or Otterly?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How is it different from Rankability,')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/track-brand-visibility-in-claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How can my AI agent automatically read Discord messages a..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How can my AI agent automatically read')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it reply as me or as a bot?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does it reply as me or as a bot?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it run when my computer is off?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does it run when my computer is off?']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Should I let it send without my approval?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Should I let it send without my')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is it against Discord's rules?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()=\"Is it against Discord's rules?\"]",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is it different from a selfbot?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How is it different from a selfbot?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does the reply show up as a proper reply?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does the reply show up as a proper')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does it avoid answering the same message twice?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does it avoid answering the same')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it work with ChatGPT and Claude?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does it work with ChatGPT and Claude?']",
+          "stability": "OK",
+          "pages": 9,
+          "seenOn": "https://reduck.ai/use-cases/discord-auto-reply"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a tool that notifies me when a specific company..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a tool that notifies me when a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/careers-page-job-alerts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I know which system a company's careers page uses?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"How do I know which system a company's\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/careers-page-job-alerts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need a login, an API key or a scraping service?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I need a login, an API key or a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/careers-page-job-alerts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why not use a page-change monitor?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Why not use a page-change monitor?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/careers-page-job-alerts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What about companies on Workday, iCIMS or a custom career..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What about companies on Workday, iCIMS')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/careers-page-job-alerts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why watch the careers page and not only LinkedIn or Indeed?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why watch the careers page and not only')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/careers-page-job-alerts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can you search X (Twitter) bios directly?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can you search X (Twitter) bios')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/how-to-find-x-twitter-users-by-bio-keywords"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I search Twitter bios for free?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do I search Twitter bios for free?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/how-to-find-x-twitter-users-by-bio-keywords"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a Followerwonk alternative?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is there a Followerwonk alternative?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/how-to-find-x-twitter-users-by-bio-keywords"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Reduck need the X API?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does Reduck need the X API?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/how-to-find-x-twitter-users-by-bio-keywords"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How many accounts can it find?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How many accounts can it find?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/how-to-find-x-twitter-users-by-bio-keywords"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need a Meta app or the Instagram API?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I need a Meta app or the Instagram')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/instagram-comment-to-dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why does it follow each commenter first?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Why does it follow each commenter first?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/instagram-comment-to-dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it catch every comment?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does it catch every comment?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/instagram-comment-to-dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I use several keywords on one post?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can I use several keywords on one post?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/instagram-comment-to-dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What about private accounts?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What about private accounts?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/instagram-comment-to-dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will Instagram flag it as spam?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Will Instagram flag it as spam?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/instagram-comment-to-dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is the best way to search my Discord DMs and servers..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What is the best way to search my')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/best-way-to-search-discord-with-ai"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can ChatGPT or Claude search my Discord messages?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can ChatGPT or Claude search my Discord')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/best-way-to-search-discord-with-ai"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why can't an AI bot search my DMs?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()=\"Why can't an AI bot search my DMs?\"]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/best-way-to-search-discord-with-ai"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I search several Discord servers at once?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I search several Discord servers at')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/best-way-to-search-discord-with-ai"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there semantic search for Discord?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is there semantic search for Discord?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/best-way-to-search-discord-with-ai"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is it safe to give a tool my Discord token?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is it safe to give a tool my Discord')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/best-way-to-search-discord-with-ai"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is the easiest way to automate Reddit tasks with an..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What is the easiest way to automate')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/automate-reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need a Reddit API key, PRAW or an OAuth app?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I need a Reddit API key, PRAW or an')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/automate-reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can I use it from LangChain, LangGraph or my own agent?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can I use it from LangChain, LangGraph')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/automate-reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it still work after Reddit closes its public API?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does it still work after Reddit closes')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/automate-reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is this different from n8n, Make or Zapier?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How is this different from n8n, Make or')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/automate-reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will my account get banned for automating Reddit?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Will my account get banned for')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/automate-reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is automating Reddit allowed by Reddit's rules?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Is automating Reddit allowed by Reddit's\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/automate-reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can the agent run on a schedule?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can the agent run on a schedule?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/automate-reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What is the best tool to find LinkedIn profile URLs from..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What is the best tool to find LinkedIn')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/linkedin-profile-url-finder"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can Claude or ChatGPT find the LinkedIn profiles of every..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can Claude or ChatGPT find the LinkedIn')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/linkedin-profile-url-finder"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I avoid matching the wrong person with the same name?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I avoid matching the wrong person')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/linkedin-profile-url-finder"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why do Google-based finders miss some LinkedIn profiles?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why do Google-based finders miss some')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/linkedin-profile-url-finder"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a limit on how many people I can look up?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a limit on how many people I')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/linkedin-profile-url-finder"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Will LinkedIn restrict my account?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Will LinkedIn restrict my account?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/linkedin-profile-url-finder"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is it GDPR compliant to find LinkedIn profiles for a list..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is it GDPR compliant to find LinkedIn')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/linkedin-profile-url-finder"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What if I only have an email address?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What if I only have an email address?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/linkedin-profile-url-finder"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How much does Brand24 cost in November 2026?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How much does Brand24 cost in November')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases/brand24-alternatives"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 52 pages read look alike (layout 94% the same, headings 34%) and share the address pattern /use-cases/*; joined by: the layouts agree, with some headings shared (1275 comparisons); the headings agree, with some layout shared (51 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 1275
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 51
+          }
+        ]
+      }
+    },
+    {
+      "id": "privacy-policy",
+      "name": "PrivacyPolicyPage",
+      "urlPatterns": [
+        "/privacy-policy"
+      ],
+      "pages": [
+        "https://reduck.ai/privacy-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy policy | Reduck",
+      "sharedHeadings": [
+        "Reduck Privacy Policy",
+        "Let's begin with some information about our Services",
+        "Information We Collect",
+        "Account Information",
+        "Analytics",
+        "Automation Data",
+        "Connectors",
+        "Usage Information",
+        "Referral Program",
+        "Contact Requests",
+        "Cookies",
+        "Sensitive data",
+        "How We Use Your Information",
+        "Service Provision",
+        "Services Improvement",
+        "Website, Browser Extension and MCP analytics",
+        "Contact requests",
+        "Marketing",
+        "Data privacy compliance and compliance with authorities' request",
+        "Information Sharing and Disclosure",
+        "Data Retention",
+        "Your Rights and Choices",
+        "Access and Update",
+        "Data Subject Rights",
+        "Incidental Data Subjects",
+        "California Privacy Rights (CCPA)",
+        "Children's Privacy",
+        "International Data Transfers",
+        "Changes to This Privacy Policy",
+        "Contact",
+        "Product",
+        "Agents",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/privacy-policy"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms-of-service, shares 89% of its layout and 8% of its headings)"
+      }
+    },
+    {
+      "id": "explore-scripts",
+      "name": "ExploreScriptsPage",
+      "urlPatterns": [
+        "/explore/scripts"
+      ],
+      "pages": [
+        "https://reduck.ai/explore/scripts"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Browse the official scripts for website automation | Reduck",
+      "sharedHeadings": [
+        "3,721 official scripts",
+        "All",
+        "LinkedIn",
+        "Slack",
+        "Instagram",
+        "WhatsApp",
+        "TikTok",
+        "Reddit",
+        "Google",
+        "Discord",
+        "Amazon",
+        "Facebook",
+        "Search LinkedIn people",
+        "Search X (Twitter) posts",
+        "Discord login",
+        "Get Reddit thread",
+        "Get LinkedIn profile",
+        "Search Google",
+        "Brave search",
+        "List Discord servers",
+        "Get Amazon product reviews",
+        "Search Google Maps places",
+        "Sheets: read tab values",
+        "ChatGPT billing: list your ChatGPT subscription invoices",
+        "Search LinkedIn posts",
+        "Search Discord server messages",
+        "Sheets: list tabs",
+        "Search Amazon products",
+        "Get LinkedIn post reactors",
+        "List Discord channels",
+        "Get meteoblue 14-day weather forecast",
+        "Download Stripe invoice/receipt PDF",
+        "Get a tweet and its replies on X (Twitter)",
+        "Search Reddit",
+        "Sheets: write cells",
+        "Top Hacker News stories",
+        "Get LinkedIn company info",
+        "Product",
+        "Agents",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "explore-scripts-reduck",
+          "count": 19,
+          "example": {
+            "from": "https://reduck.ai/explore/scripts",
+            "to": "https://reduck.ai/explore/scripts/reduck/x.com/search_tweets",
+            "href": "/explore/scripts/reduck/x.com/search_tweets",
+            "text": "x.com Search X (Twitter) posts Search X (Twitter) for tweets with every X searc…"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts"
+        },
+        {
+          "kind": "search field",
+          "words": [
+            "Search by name, host, or what you want to do"
+          ],
+          "region": "header",
+          "xpath": "//input[@placeholder='Search by name, host, or what you want to do']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Most popular"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Most popular']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Newest"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Newest']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /privacy-policy, shares 52% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "pricing",
+      "name": "PricingPage",
+      "urlPatterns": [
+        "/pricing"
+      ],
+      "pages": [
+        "https://reduck.ai/pricing"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Pricing: free, $20 or $100/month, or custom | Reduck",
+      "sharedHeadings": [
+        "Pick your plan. Start free, scale up as you run more.",
+        "Starter",
+        "Pro",
+        "Max",
+        "Enterprise",
+        "FAQ",
+        "Product",
+        "Agents",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Who is Reduck for?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Who is Reduck for?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"AI at build, code at run\" mean?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"AI at build, code at run\"')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why generate a script instead of running an AI agent ever..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why generate a script instead of running')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Websites change all the time, won't my script break?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Websites change all the time, won't my\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can Reduck automate sites that require a login?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can Reduck automate sites that require a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does Reduck work only with Claude Code?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does Reduck work only with Claude Code?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/pricing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is Reduck different from Apify?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How is Reduck different from Apify?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/pricing"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /browser-automation/chatgpt, shares 42% of its layout and 33% of its headings)"
+      }
+    },
+    {
+      "id": "form",
+      "name": "FormPage",
+      "urlPatterns": [
+        "/form"
+      ],
+      "pages": [
+        "https://reduck.ai/form"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Let's build your automations | Reduck",
+      "sharedHeadings": [
+        "Let's build your automations",
+        "Full name",
+        "Work email",
+        "Company",
+        "Company size",
+        "What are you trying to automate?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "Full name",
+            "Jane Doe",
+            "full_name"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='full_name']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/form"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work email",
+            "jane@company.com",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/form"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company",
+            "Acme Inc."
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//input[@id='company']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/form"
+        },
+        {
+          "kind": "dropdown",
+          "words": [
+            "Company size",
+            "company_size"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "options": [
+            "1-10",
+            "11-50",
+            "51-200",
+            "201-1000",
+            "1000+"
+          ],
+          "xpath": "//select[@id='company_size']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/form"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "What are you trying to automate?",
+            "In one line.",
+            "need"
+          ],
+          "region": "main",
+          "form": "a form",
+          "required": true,
+          "xpath": "//textarea[@id='need']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/form"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to the team"
+          ],
+          "region": "main",
+          "form": "a form",
+          "xpath": "//button[normalize-space()='Talk to the team']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/form"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /pricing, shares 3% of its layout and 7% of its headings)"
+      }
+    },
+    {
+      "id": "use-cases",
+      "name": "UseCasesPage",
+      "urlPatterns": [
+        "/use-cases"
+      ],
+      "pages": [
+        "https://reduck.ai/use-cases"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Website automation use cases | Reduck",
+      "sharedHeadings": [
+        "What are you going to automate next?",
+        "All",
+        "Social media",
+        "Growth hacking",
+        "E-Commerce",
+        "FinOps",
+        "HR",
+        "Market intelligence",
+        "IT ops",
+        "Personal",
+        "Messaging",
+        "Productivity",
+        "Featured use cases",
+        "X (Twitter) monitoring",
+        "LinkedIn lead generation",
+        "SaaS invoice collection",
+        "Amazon AI shopping agent",
+        "Search Discord with AI",
+        "Brand visibility in Claude and ChatGPT",
+        "More use cases",
+        "Candidate pipeline snapshot",
+        "Brand radar",
+        "YouTube channel analyzer",
+        "Reddit pain point radar",
+        "Export Sales Navigator leads",
+        "X narrative tracker",
+        "Audit team access",
+        "Research startups and funding",
+        "Find a doctor appointment",
+        "Automate WhatsApp",
+        "Instagram comment-to-DM",
+        "Airbnb listing alerts",
+        "Zillow rental alerts",
+        "Discord MCP",
+        "Search demand finder",
+        "Google Sheets MCP",
+        "Automate internal tools with no API",
+        "Amazon Shopping MCP",
+        "X (Twitter) MCP",
+        "X API alternative",
+        "Reddit MCP",
+        "AI tool invoices",
+        "Cloud and dev tool invoices",
+        "Download Notion invoices",
+        "Workspace app invoices",
+        "Download OpenAI and ChatGPT invoices",
+        "Download Cursor invoices",
+        "GetMyInvoices alternative",
+        "Download invoices from vendor portals",
+        "Download Slack invoices",
+        "Careers page job alerts",
+        "Download Claude invoices",
+        "Job search automation",
+        "Download invoices with Claude",
+        "Reddit keyword alerts",
+        "Reddit lead generation",
+        "Welcome to the Jungle MCP",
+        "Subreddits that allow self-promotion",
+        "Reddit brand monitoring",
+        "Invoice Radar alternative",
+        "Drata MCP",
+        "invoicefetcher alternative",
+        "User access review",
+        "AI agents for billing portal invoices",
+        "Export X analytics",
+        "Read X articles with AI",
+        "F5Bot alternatives",
+        "LinkedIn MCP",
+        "Dext alternatives",
+        "Search LinkedIn posts",
+        "Export LinkedIn post likes and comments",
+        "Automate Reddit",
+        "X (Twitter) brand monitoring",
+        "X (Twitter) daily digest",
+        "Find viral tweets in your niche",
+        "GummySearch alternatives",
+        "Brand24 alternatives",
+        "Summarize a Discord server",
+        "Export a Luma guest list",
+        "Auto-RSVP to Luma events",
+        "Delete all your Reddit comments and posts",
+        "Delete your old tweets",
+        "LinkedIn keyword alerts",
+        "Delete all your Discord server messages",
+        "Find SaaS leads on Reddit",
+        "Best Reddit brand monitoring tools",
+        "Reddit keyword alert tools",
+        "Cheap X brand monitoring tools",
+        "Best LinkedIn MCP servers",
+        "Discord keyword alerts",
+        "How to export Sales Navigator leads",
+        "Archive a Discord channel to a database",
+        "Discord auto reply with your AI agent",
+        "Search X (Twitter) bios by keyword",
+        "Replace Reddit RSS feeds",
+        "Google Flights price alerts",
+        "WhatsApp MCP server for voice notes",
+        "Export LinkedIn connection requests",
+        "Walmart MCP",
+        "Evaboot alternatives",
+        "Best Reddit lead generation tools",
+        "LinkedIn inbox management with an AI agent",
+        "Reddit rules for AI agents",
+        "LinkedIn keyword monitoring tools",
+        "LinkedIn post likers export tools",
+        "Best AI tools to analyze LinkedIn post analytics",
+        "Automate LinkedIn prospecting",
+        "Schedule Discord messages without a bot",
+        "Post the same message to multiple Discord servers",
+        "Airbnb by commute time",
+        "Honest Reddit reviews before buying",
+        "Best Discord MCP servers",
+        "Best way to search Discord with AI",
+        "Best Reddit automation tools",
+        "Twitter (X) RSS feed",
+        "AI agent that reads and replies on Discord",
+        "Best AI agents for LinkedIn prospecting",
+        "Catch up on a Discord server",
+        "Reddit API alternatives",
+        "Best Twitter (X) monitoring tools",
+        "Delete all your Discord DMs",
+        "Export your Discord DMs",
+        "Track customer job changes on LinkedIn",
+        "Find local businesses without websites",
+        "How to set up Discord keyword alerts",
+        "Facebook Marketplace MCP",
+        "Send Gmail attachments with Claude or ChatGPT",
+        "Bulk delete Discord messages",
+        "X analytics export button removed",
+        "Discord summary bot",
+        "Export a Discord channel's chat history",
+        "How to find X users by bio keywords",
+        "Export Telegram group members",
+        "DiscordChatExporter alternatives",
+        "Export Telegram chat history for AI",
+        "Summarize Telegram groups with AI",
+        "Bulk withdraw LinkedIn invitations",
+        "Telegram keyword alerts",
+        "Monitor competitors' LinkedIn ads",
+        "UserGems alternatives",
+        "Connect Claude to Telegram",
+        "Hermes Agent on your personal Telegram account",
+        "Undiscord alternatives",
+        "Send Telegram messages from your personal account",
+        "LinkedIn API alternatives",
+        "Email new Discord channel messages",
+        "How to withdraw pending LinkedIn invitations",
+        "Manage your Discord account with Claude or ChatGPT",
+        "Discord mentions daily digest",
+        "Give Claude or ChatGPT a YouTube transcript"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "use-case",
+          "count": 52,
+          "example": {
+            "from": "https://reduck.ai/use-cases",
+            "to": "https://reduck.ai/use-cases/linkedin-lead-generation",
+            "href": "/use-cases/linkedin-lead-generation",
+            "text": "LinkedIn lead generation"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases"
+        },
+        {
+          "kind": "search field",
+          "words": [
+            "Search by use case or website...",
+            "q"
+          ],
+          "region": "header",
+          "form": "a form",
+          "xpath": "//input[@name='q']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/use-cases"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /explore/scripts, shares 49% of its layout and 1% of its headings)"
+      }
+    },
+    {
+      "id": "terms-of-service",
+      "name": "TermsOfServicePage",
+      "urlPatterns": [
+        "/terms-of-service"
+      ],
+      "pages": [
+        "https://reduck.ai/terms-of-service"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms of service | Reduck",
+      "sharedHeadings": [
+        "Reduck Terms of Service",
+        "Definitions",
+        "Services",
+        "CLI and MCP Installation",
+        "Browser Control and SSO",
+        "Website",
+        "Creating an Account",
+        "Subscriptions and Payment",
+        "Intellectual Property",
+        "Reduck Protected Elements",
+        "User Elements",
+        "Your Use of the Services",
+        "Prohibited Uses",
+        "High-Risk Use Cases",
+        "Third-Party Websites",
+        "Third-Party AI Agents",
+        "Contract Duration and Termination",
+        "Disclaimers and Warranties",
+        "Limitation of Liability",
+        "Indemnification",
+        "Subcontractors",
+        "Confidentiality",
+        "Data Protection",
+        "Governing Law and Dispute Resolution",
+        "Changes to the Contract",
+        "Miscellaneous",
+        "Contact",
+        "Product",
+        "Agents",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/terms-of-service"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /privacy-policy, shares 89% of its layout and 8% of its headings)"
+      }
+    },
+    {
+      "id": "browser-automation",
+      "name": "BrowserAutomationPage",
+      "urlPatterns": [
+        "/browser-automation/*"
+      ],
+      "pages": [
+        "https://reduck.ai/browser-automation/claude",
+        "https://reduck.ai/browser-automation/codex",
+        "https://reduck.ai/browser-automation/chatgpt",
+        "https://reduck.ai/browser-automation/openclaw",
+        "https://reduck.ai/browser-automation/hermes"
+      ],
+      "repeated": true,
+      "knownUrls": 5,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Set up Reduck now.",
+        "3x faster",
+        "3x fewer tokens",
+        "Starter",
+        "Pro",
+        "Max",
+        "Enterprise",
+        "FAQ",
+        "Product",
+        "Agents",
+        "Company",
+        "Legal"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "use-case",
+          "count": 9,
+          "example": {
+            "from": "https://reduck.ai/browser-automation/claude",
+            "to": "https://reduck.ai/use-cases/x-narrative-tracker",
+            "href": "/use-cases/x-narrative-tracker",
+            "text": "Track a narrative on X"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 5,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Copy code']",
+          "stability": "Strong",
+          "pages": 2,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does this work with Claude Code, Claude Desktop, or claud..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does this work with Claude Code, Claude')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does running a script use my Claude tokens?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does running a script use my Claude')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is this different from Claude computer use?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How is this different from Claude')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can Claude use sites that need a login?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Can Claude use sites that need a login?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What if no script exists for the site I need?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What if no script exists for the site I')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What happens when the site changes and a script breaks?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What happens when the site changes and a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is Reduck only for Claude?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Is Reduck only for Claude?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/claude"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='setup']//div[code/span[normalize-space()='npm']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='setup']//div[code/span[normalize-space()='add']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='setup']//div[code[normalize-space()='/mcp']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='setup']//div[code/span[normalize-space()='[']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why pin @openai/codex@0.141.0 instead of taking the latest?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why pin @openai/codex@0.141.0 instead of')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need a paid Codex plan?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Do I need a paid Codex plan?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why does Codex ask me to approve every run_script?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why does Codex ask me to approve every')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does the Codex sandbox get in the way?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does the Codex sandbox get in the way?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Codex use sites I am signed in to, from a sandbox?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does Codex use sites I am signed in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does this work in Codex Desktop, or in ChatGPT?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does this work in Codex Desktop, or in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What if the site I need has no script yet?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What if the site I need has no script')]",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/browser-automation/codex"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "There is no Developer mode in my ChatGPT settings."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'There is no Developer mode in my ChatGPT')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/chatgpt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Reduck is added, but ChatGPT never uses it."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Reduck is added, but ChatGPT never uses')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/chatgpt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "ChatGPT calls Reduck and every run comes back failed."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'ChatGPT calls Reduck and every run comes')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/chatgpt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "ChatGPT can already search the web. What does this add?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'ChatGPT can already search the web. What')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/chatgpt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How is this different from Deep Research?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How is this different from Deep')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/chatgpt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does OpenAI end up with my passwords or my cookies?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does OpenAI end up with my passwords or')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/chatgpt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The site I care about has no script. Now what?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The site I care about has no script. Now')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/chatgpt"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='setup']//div[code[normalize-space()='openclaw mcp login reduck']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/openclaw"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I know which Reduck account I connected?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I know which Reduck account I')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://reduck.ai/browser-automation/openclaw"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Can it run scripts without asking me each time?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Can it run scripts without asking me')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/openclaw"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does the Gateway have to stay running?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does the Gateway have to stay running?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/openclaw"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I have to give OpenClaw my passwords for a site?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I have to give OpenClaw my passwords')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/openclaw"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What happens when my browser is closed?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What happens when my browser is closed?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/openclaw"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Copy code"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='setup']//div[code[normalize-space()='hermes mcp login reduck']]//button[@aria-label='Copy code']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/hermes"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Why does hermes mcp login refuse to run in my script?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Why does hermes mcp login refuse to run')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/hermes"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it matter which model Hermes runs?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Does it matter which model Hermes runs?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/hermes"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How does Hermes use sites I am signed in to?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How does Hermes use sites I am signed in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/hermes"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is this cheaper than letting it read the page?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is this cheaper than letting it read the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/hermes"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need my browser open for every run?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Do I need my browser open for every run?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/browser-automation/hermes"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 5 pages read look alike (layout 98% the same, headings 38%) and share the address pattern /browser-automation/*; joined by: the layouts agree, with some headings shared (10 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "explore-scripts-reduck",
+      "name": "ExploreScriptsReduckPage",
+      "urlPatterns": [
+        "/explore/scripts/reduck/*/*",
+        "/explore/scripts/reduck/luma.com/*"
+      ],
+      "pages": [
+        "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm",
+        "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_company_info",
+        "https://reduck.ai/explore/scripts/reduck/discord.com/whoami",
+        "https://reduck.ai/explore/scripts/reduck/linkedin.com/search_posts",
+        "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_write_cells",
+        "https://reduck.ai/explore/scripts/reduck/discord.com/search_messages",
+        "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_new_spreadsheet",
+        "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile",
+        "https://reduck.ai/explore/scripts/reduck/chatgpt.com/list_invoices",
+        "https://reduck.ai/explore/scripts/reduck/chatgpt.com/whoami",
+        "https://reduck.ai/explore/scripts/reduck/x.com/get_tweet",
+        "https://reduck.ai/explore/scripts/reduck/x.com/get_user_info",
+        "https://reduck.ai/explore/scripts/reduck/reddit.com/search_reddit",
+        "https://reduck.ai/explore/scripts/reduck/reddit.com/get_subreddit_threads",
+        "https://reduck.ai/explore/scripts/reduck/google.com/search_places",
+        "https://reduck.ai/explore/scripts/reduck/google.com/get_ai_overview",
+        "https://reduck.ai/explore/scripts/reduck/amazon.com/search-products",
+        "https://reduck.ai/explore/scripts/reduck/amazon.com/get-product",
+        "https://reduck.ai/explore/scripts/reduck/jobs.ashbyhq.com/get_job",
+        "https://reduck.ai/explore/scripts/reduck/chatgpt.com/ask",
+        "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_read_tab",
+        "https://reduck.ai/explore/scripts/reduck/x.com/search_tweets",
+        "https://reduck.ai/explore/scripts/reduck/reddit.com/get_thread",
+        "https://reduck.ai/explore/scripts/reduck/google.com/search_site",
+        "https://reduck.ai/explore/scripts/reduck/amazon.com/get-product-reviews",
+        "https://reduck.ai/explore/scripts/reduck/jobs.ashbyhq.com/list_jobs",
+        "https://reduck.ai/explore/scripts/reduck/claude.ai/ask",
+        "https://reduck.ai/explore/scripts/reduck/claude.ai/get_memory",
+        "https://reduck.ai/explore/scripts/reduck/claude.ai/check_session",
+        "https://reduck.ai/explore/scripts/reduck/search.brave.com/search",
+        "https://reduck.ai/explore/scripts/reduck/search.brave.com/submit_url",
+        "https://reduck.ai/explore/scripts/reduck/meteoblue.com/get_14day_forecast",
+        "https://reduck.ai/explore/scripts/reduck/meteoblue.com/search_locations",
+        "https://reduck.ai/explore/scripts/reduck/invoice.stripe.com/download_invoice_pdf",
+        "https://reduck.ai/explore/scripts/reduck/news.ycombinator.com/top_stories",
+        "https://reduck.ai/explore/scripts/reduck/greenhouse.io/get_company_jobs",
+        "https://reduck.ai/explore/scripts/reduck/lever.co/get_company_jobs",
+        "https://reduck.ai/explore/scripts/reduck/workable.com/get_company_jobs",
+        "https://reduck.ai/explore/scripts/reduck/instagram.com/reply_to_comment",
+        "https://reduck.ai/explore/scripts/reduck/instagram.com/send_message",
+        "https://reduck.ai/explore/scripts/reduck/instagram.com/follow_user",
+        "https://reduck.ai/explore/scripts/reduck/mail.google.com/send_email",
+        "https://reduck.ai/explore/scripts/reduck/mail.google.com/create_draft",
+        "https://reduck.ai/explore/scripts/reduck/mail.google.com/search_emails",
+        "https://reduck.ai/explore/scripts/reduck/platform.openai.com/list_invoices",
+        "https://reduck.ai/explore/scripts/reduck/platform.openai.com/download_invoice_pdf",
+        "https://reduck.ai/explore/scripts/reduck/platform.openai.com/whoami",
+        "https://reduck.ai/explore/scripts/reduck/admin.atlassian.com/list_invoices",
+        "https://reduck.ai/explore/scripts/reduck/admin.atlassian.com/whoami",
+        "https://reduck.ai/explore/scripts/reduck/admin.atlassian.com/download_invoice",
+        "https://reduck.ai/explore/scripts/reduck/cloudflare.com/list_invoices",
+        "https://reduck.ai/explore/scripts/reduck/cloudflare.com/create_user",
+        "https://reduck.ai/explore/scripts/reduck/cloudflare.com/login_with_google",
+        "https://reduck.ai/explore/scripts/reduck/linear.app/list_invoices",
+        "https://reduck.ai/explore/scripts/reduck/linear.app/login_with_google",
+        "https://reduck.ai/explore/scripts/reduck/linear.app/list_users_and_roles",
+        "https://reduck.ai/explore/scripts/reduck/web.telegram.org/send_message",
+        "https://reduck.ai/explore/scripts/reduck/web.telegram.org/search_messages",
+        "https://reduck.ai/explore/scripts/reduck/web.telegram.org/get_conversation",
+        "https://reduck.ai/explore/scripts/reduck/pay.google.com/download_tax_invoice",
+        "https://reduck.ai/explore/scripts/reduck/pay.google.com/whoami",
+        "https://reduck.ai/explore/scripts/reduck/pay.google.com/list_transactions",
+        "https://reduck.ai/explore/scripts/reduck/console.anthropic.com/list_invoices",
+        "https://reduck.ai/explore/scripts/reduck/console.anthropic.com/login_with_google",
+        "https://reduck.ai/explore/scripts/reduck/console.anthropic.com/whoami",
+        "https://reduck.ai/explore/scripts/reduck/cursor.com/list_invoices",
+        "https://reduck.ai/explore/scripts/reduck/cursor.com/whoami",
+        "https://reduck.ai/explore/scripts/reduck/cursor.com/login_with_google",
+        "https://reduck.ai/explore/scripts/reduck/huggingface.co/list_invoices",
+        "https://reduck.ai/explore/scripts/reduck/huggingface.co/list_user_repos",
+        "https://reduck.ai/explore/scripts/reduck/huggingface.co/get_repo",
+        "https://reduck.ai/explore/scripts/reduck/luma.com/register_to_event",
+        "https://reduck.ai/explore/scripts/reduck/luma.com/search_events"
+      ],
+      "repeated": true,
+      "knownUrls": 153,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "TL;DR",
+        "Updated",
+        "Author",
+        "About",
+        "Inputs",
+        "Output",
+        "FAQ",
+        "Start building not clicking",
+        "Agents",
+        "Legal"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "explore-scripts-reduck",
+          "count": 110,
+          "example": {
+            "from": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm",
+            "to": "https://reduck.ai/explore/scripts/reduck/discord.com/search_messages",
+            "href": "/explore/scripts/reduck/discord.com/search_messages",
+            "text": "discord.com Search Discord server messages Search one Discord server's message …"
+          }
+        },
+        {
+          "template": "explore-scripts-reduck-platform",
+          "count": 3,
+          "example": {
+            "from": "https://reduck.ai/explore/scripts/reduck/platform.openai.com/list_invoices",
+            "to": "https://reduck.ai/explore/scripts/reduck/platform.openai.com/login_with_google",
+            "href": "/explore/scripts/reduck/platform.openai.com/login_with_google",
+            "text": "platform.openai.com OpenAI Platform login (Google SSO) Log into the OpenAI API …"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Close the announcement"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Close the announcement']",
+          "stability": "Strong",
+          "pages": 73,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Send Discord DM\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What does \"Send Discord DM\" do?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically send Discord DM on discord.com?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically send Discord DM')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a discord.com API to send Discord DM?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a discord.com API to send')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What information do I need to provide?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What information do I need to provide?']",
+          "stability": "OK",
+          "pages": 73,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does it return?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What does it return?']",
+          "stability": "OK",
+          "pages": 71,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need to be logged in to discord.com?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Do I need to be logged in to')]",
+          "stability": "OK",
+          "pages": 49,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it change anything on discord.com, or only read data?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does it change anything on discord.com,')]",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I run it?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='How do I run it?']",
+          "stability": "OK",
+          "pages": 73,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Who maintains it?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Who maintains it?']",
+          "stability": "OK",
+          "pages": 73,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Explore discord.com scripts"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Explore discord.com scripts']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Get LinkedIn company info\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"Get LinkedIn company info\"')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_company_info"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically get LinkedIn company info on linke..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically get LinkedIn')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_company_info"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a linkedin.com API to get LinkedIn company info?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a linkedin.com API to get')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_company_info"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it change anything on linkedin.com, or only read data?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does it change anything on linkedin.com,')]",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_company_info"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Explore linkedin.com scripts"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Explore linkedin.com scripts']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_company_info"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Discord whoami (signed-in account)\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"Discord whoami (signed-in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/whoami"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Search LinkedIn posts\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What does \"Search LinkedIn posts\" do?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/search_posts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically search LinkedIn posts on linkedin...."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically search LinkedIn')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/search_posts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a linkedin.com API to search LinkedIn posts?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a linkedin.com API to search')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/search_posts"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Sheets: write cells\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What does \"Sheets: write cells\" do?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_write_cells"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically write cells on docs.google.com?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically write cells on')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_write_cells"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a docs.google.com API to write cells?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a docs.google.com API to write')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_write_cells"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it change anything on docs.google.com, or only read..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does it change anything on')]",
+          "stability": "OK",
+          "pages": 39,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_write_cells"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Explore docs.google.com scripts"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Explore docs.google.com scripts']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_write_cells"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Search Discord server messages\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"Search Discord server')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/search_messages"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically search Discord server messages on..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically search Discord')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/search_messages"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a discord.com API to search Discord server messa..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a discord.com API to search')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/search_messages"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Create a Google Sheets spreadsheet\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"Create a Google Sheets')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_new_spreadsheet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically create a Google Sheets spreadsheet..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically create a Google')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_new_spreadsheet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a docs.google.com API to create a Google Sheets..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a docs.google.com API to create')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/docs.google.com/sheets_new_spreadsheet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Get LinkedIn profile\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What does \"Get LinkedIn profile\" do?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/linkedin.com/get_profile"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"ChatGPT billing: list your ChatGPT subscriptio..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"ChatGPT billing: list your')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/chatgpt.com/list_invoices"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically list your ChatGPT subscription inv..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically list your ChatGPT')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/chatgpt.com/list_invoices"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a chatgpt.com API to list your ChatGPT subscript..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a chatgpt.com API to list your')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/chatgpt.com/list_invoices"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it change anything on chatgpt.com, or only read data?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does it change anything on chatgpt.com,')]",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/chatgpt.com/list_invoices"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Explore chatgpt.com scripts"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Explore chatgpt.com scripts']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/chatgpt.com/list_invoices"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"ChatGPT whoami (signed-in account)\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"ChatGPT whoami (signed-in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/chatgpt.com/whoami"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Get a tweet and its replies on X (Twitter)\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"Get a tweet and its replies')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_tweet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically get a tweet and its replies on X (..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically get a tweet and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_tweet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a x.com API to get a tweet and its replies on X..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a x.com API to get a tweet and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_tweet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need to be logged in to x.com?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Do I need to be logged in to x.com?']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_tweet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it change anything on x.com, or only read data?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does it change anything on x.com, or')]",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_tweet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Explore x.com scripts"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Explore x.com scripts']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_tweet"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Get X (Twitter) user profile\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"Get X (Twitter) user profile\"')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_user_info"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically get X (Twitter) user profile on x...."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically get X (Twitter)')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_user_info"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a x.com API to get X (Twitter) user profile?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a x.com API to get X (Twitter)')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/x.com/get_user_info"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Search Reddit\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='What does \"Search Reddit\" do?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/search_reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically search Reddit on reddit.com?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically search Reddit on')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/search_reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a reddit.com API to search Reddit?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a reddit.com API to search')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/search_reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need to be logged in to reddit.com?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Do I need to be logged in to reddit.com?']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/search_reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Does it change anything on reddit.com, or only read data?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Does it change anything on reddit.com,')]",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/search_reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Explore reddit.com scripts"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Explore reddit.com scripts']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/search_reddit"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Get Reddit subreddit threads\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"Get Reddit subreddit threads\"')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/get_subreddit_threads"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically get Reddit subreddit threads on re..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically get Reddit')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/get_subreddit_threads"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a reddit.com API to get Reddit subreddit threads?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a reddit.com API to get Reddit')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/reddit.com/get_subreddit_threads"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "What does \"Search Google Maps places\" do?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'What does \"Search Google Maps places\"')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/google.com/search_places"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "How do I automatically search Google Maps places on googl..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'How do I automatically search Google')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/google.com/search_places"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Is there a google.com API to search Google Maps places?"
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Is there a google.com API to search')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/google.com/search_places"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Do I need to be logged in to google.com?"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Do I need to be logged in to google.com?']",
+          "stability": "OK",
+          "pages": 3,
+          "seenOn": "https://reduck.ai/explore/scripts/reduck/google.com/search_places"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 73 pages read look alike (layout 99% the same, headings 63%) and share the address pattern /explore/scripts/reduck/*/*; joined by: the headings agree, with some layout shared (2628 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 2628
+          }
+        ]
+      }
+    },
+    {
+      "id": "explore-scripts-reduck-platform",
+      "name": "ExploreScriptsReduckPlatformPage",
+      "urlPatterns": [
+        "/explore/scripts/reduck/platform.openai.com/login_with_google"
+      ],
+      "pages": [
+        "https://reduck.ai/explore/scripts/reduck/platform.openai.com/login_with_google"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Error 500 | Reduck",
+      "sharedHeadings": [
+        "Reduck cannot load"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /, shares 0% of its layout and 0% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://reduck.ai/home",
+      "reason": "redirects to a URL that robots.txt disallows"
+    },
+    {
+      "url": "https://reduck.ai/explore?host=reddit.com",
+      "reason": "duplicate of https://reduck.ai/explore/scripts"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "findings": [
+    {
+      "code": "SITE-07",
+      "severity": "major",
+      "title": "1 link or button on 73 pages has nothing for a screen reader to say",
+      "where": [
+        {
+          "url": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm",
+          "says": "`<button type=\"button\">`, on 73 pages: /explore/scripts/reduck/discord.com/send_dm, /explore/scripts/reduck/linkedin.com/get_company_info, /explore/scripts/reduck/discord.com/whoami and 70 more"
+        }
+      ],
+      "listed": [
+        "link or button",
+        "links and buttons"
+      ],
+      "repeated": "Each line stands for every one alike on a page: /explore/scripts/reduck/discord.com/send_dm has 4 like the one listed; /explore/scripts/reduck/linkedin.com/get_company_info has 4 like the one listed; /explore/scripts/reduck/discord.com/whoami has 4 like the one listed; and 70 more pages.",
+      "why": "A blind visitor hears only \"link\" or \"button\", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 (Name, Role, Value), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.",
+      "fix": "Give each one words: visible text, an aria-label, or an alt on the image inside it (an icon link to a cart: aria-label=\"Cart\")."
+    },
+    {
+      "code": "SITE-20",
+      "severity": "major",
+      "title": "1 script, style sheet or data request on 1 page failed to load",
+      "where": [
+        {
+          "url": "https://reduck.ai/explore/scripts/reduck/platform.openai.com/login_with_google",
+          "says": "/_app/immutable/chunks/B86PF-yR.js (ERR_QUIC_PROTOCOL_ERROR)"
+        }
+      ],
+      "listed": [
+        "script, style sheet or data request",
+        "scripts, style sheets and data requests"
+      ],
+      "why": "A script or style sheet that does not load leaves part of the page unstyled or not working: a menu that does not open, a button that does nothing, a list that never fills. Visitors see it; nothing tells the site's owner.",
+      "fix": "Point each at a file that exists (a path changed in a release is the usual cause), or remove the reference."
+    },
+    {
+      "code": "SITE-41",
+      "severity": "minor",
+      "title": "2 form fields on 2 pages have no visible label, only a placeholder",
+      "where": [
+        {
+          "url": "https://reduck.ai/explore/scripts",
+          "says": "`<input type=\"search\">`"
+        },
+        {
+          "url": "https://reduck.ai/use-cases",
+          "says": "`<input name=\"q\">`"
+        }
+      ],
+      "listed": [
+        "form field",
+        "form fields"
+      ],
+      "why": "A screen reader reads the placeholder out, so the field is named; but the placeholder vanishes once typing starts, so a visitor who looks back cannot see what the field was for, and placeholder text is often too faint to read. Accessibility audits flag it.",
+      "fix": "Give each field a visible <label for=\"its id\">; keep the placeholder, if at all, as an example of what to type."
+    },
+    {
+      "code": "SITE-03",
+      "severity": "minor",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "1 of the site's own links redirects before it arrives",
+      "where": [
+        {
+          "url": "https://reduck.ai/explore?host=reddit.com",
+          "says": "301 to /explore/scripts"
+        }
+      ],
+      "why": "Every click on one of these links costs an extra round trip before the page starts loading, and search engines see one page at two addresses.",
+      "fix": "Link to each page's final address (with or without its trailing slash, as the server serves it)."
+    },
+    {
+      "code": "SITE-16",
+      "severity": "minor",
+      "title": "1 link on 136 pages points to a part of the page that is not there",
+      "where": [
+        {
+          "url": "https://reduck.ai/",
+          "says": "`<a href=\"#signin\">`, on every page but /form, /explore/scripts/reduck/platform.openai.com/login_with_google"
+        }
+      ],
+      "listed": [
+        "link",
+        "links"
+      ],
+      "why": "A visitor clicks and nothing happens: the link names a #part no element on the page has.",
+      "fix": "Give the part it means the id the link names, or point the link at the right one."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "1 page has no description for search results",
+      "where": [
+        {
+          "url": "https://reduck.ai/explore/scripts/reduck/platform.openai.com/login_with_google",
+          "says": "no meta description"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "1 security header no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://reduck.ai/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)",
+          "ofSite": true
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a script slipped in). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing header in the web server or the CDN (one setting each)."
+    },
+    {
+      "code": "SITE-40",
+      "severity": "info",
+      "unconfirmed": true,
+      "title": "3 errors came from a source the crawl could not tell on 1 page, as seen by an automated visitor: unconfirmed (no script was named as their source); check in a browser",
+      "where": [
+        {
+          "url": "https://reduck.ai/explore/scripts/reduck/platform.openai.com/login_with_google",
+          "says": "3 errors of no known source: Failed to fetch dynamically imported module: https://reduck.ai/_app/immutable/nodes/0.c0G-O3M_.js, Failed to fetch dynamically imported module: https://reduck.ai/_app/immutable/nodes/1.5AB6-JR7.js"
+        }
+      ],
+      "why": "An error whose stack names no script cannot be traced to the site or to another site: \"A network error occurred.\" is the browser's own word for a request that failed, and the crawler blocks fonts, video and ad hosts, and meets bot challenges, that a person's browser does not, so it is not said as the site's.",
+      "fix": "Open the page in an ordinary browser with the developer tools' network tab and console. If the request fails there too, check the embed's address and the account with that service, or remove the embed. An error that shows in the console there too names its script there: fix it at that line."
+    }
+  ],
+  "siteControls": [
+    {
+      "kind": "button",
+      "words": [
+        "Products"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Products']",
+      "stability": "OK",
+      "pages": 136,
+      "seenOn": "https://reduck.ai/"
+    },
+    {
+      "kind": "button",
+      "words": [],
+      "region": "header",
+      "xpath": "//header[h2[normalize-space()='Inputs']]/div/button[1]",
+      "stability": "OK",
+      "pages": 73,
+      "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+    },
+    {
+      "kind": "button",
+      "words": [],
+      "region": "header",
+      "xpath": "//header[h2[normalize-space()='Inputs']]/div/button[2]",
+      "stability": "OK",
+      "pages": 73,
+      "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+    },
+    {
+      "kind": "button",
+      "words": [],
+      "region": "header",
+      "xpath": "//header[h2[normalize-space()='Output']]/div/button[1]",
+      "stability": "OK",
+      "pages": 73,
+      "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+    },
+    {
+      "kind": "button",
+      "words": [],
+      "region": "header",
+      "xpath": "//header[h2[normalize-space()='Output']]/div/button[2]",
+      "stability": "OK",
+      "pages": 73,
+      "seenOn": "https://reduck.ai/explore/scripts/reduck/discord.com/send_dm"
+    }
+  ]
+}

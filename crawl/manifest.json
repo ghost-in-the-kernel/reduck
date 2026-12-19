@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "65c8a87de953ba5ff07a020594a9933b49b36831",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-19T01:19:35.312Z",
+  "command": "suite-builder build https://reduck.ai/",
+  "templates": "crawl/reduck.ai.templates.json",
+  "crawl": "crawl/reduck.ai.crawl.json",
+  "crawlFileSaved": "2026-12-19T01:19:32.371Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "1297a425a5bbe7e4",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}

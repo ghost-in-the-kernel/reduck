@@ -1,0 +1,150 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/use-cases/*",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "UseCasePage",
+      "patterns": [
+        "/use-cases/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/explore/scripts",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "ExploreScriptsPage",
+      "patterns": [
+        "/explore/scripts"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/pricing",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "PricingPage",
+      "patterns": [
+        "/pricing"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/form",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "FormPage",
+      "patterns": [
+        "/form"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/use-cases",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "UseCasesPage",
+      "patterns": [
+        "/use-cases"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/terms-of-service",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "TermsOfServicePage",
+      "patterns": [
+        "/terms-of-service"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/browser-automation/*",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "BrowserAutomationPage",
+      "patterns": [
+        "/browser-automation/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/explore/scripts/reduck/*/*",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "ExploreScriptsReduckPage",
+      "patterns": [
+        "/explore/scripts/reduck/*/*",
+        "/explore/scripts/reduck/luma.com/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    },
+    {
+      "id": "type:/explore/scripts/reduck/platform.openai.com/login_with_google",
+      "kind": "page-type",
+      "introducedAt": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4",
+      "cls": "ExploreScriptsReduckPlatformPage",
+      "patterns": [
+        "/explore/scripts/reduck/platform.openai.com/login_with_google"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "1297a425a5bbe7e4a6bb09ddc03067b90474122dbb87fc70175db07d6571b7d4"
+      }
+    }
+  ]
+}
