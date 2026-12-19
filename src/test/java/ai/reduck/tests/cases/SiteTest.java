@@ -10,7 +10,8 @@ import ai.reduck.tests.framework.BaseTest;
 import ai.reduck.tests.pages.browserautomation.BrowserAutomationPage;
 import ai.reduck.tests.pages.explorescripts.ExploreScriptsPage;
 import ai.reduck.tests.pages.explorescriptsreduck.ExploreScriptsReduckPage;
-import ai.reduck.tests.pages.explorescriptsreduck2.ExploreScriptsReduckPlatformPage;
+// ==== YOURS (no-error-page-import): the error-page type is taken out ====
+// ==== END YOURS (no-error-page-import) ====
 import ai.reduck.tests.pages.form.FormPage;
 import ai.reduck.tests.pages.home.HomePage;
 import ai.reduck.tests.pages.pricing.PricingPage;
@@ -157,15 +158,8 @@ class SiteTest extends BaseTest {
         Checks.hasCount(page, "main headings (h1)", page.locator("seen=//h1"), 1);
     }
 
-    @Test
-    @Tag("seo")
-    @DisplayName("ExploreScriptsReduckPlatformPage has one main heading (h1)")
-    void exploreScriptsReduckPlatformPageHasOneMainHeading() {
-        boolean disabled = false;
-        assumeFalse(disabled, "This test is switched off (disabled = true).");
-        new ExploreScriptsReduckPlatformPage(page).open();
-        Checks.hasCount(page, "main headings (h1)", page.locator("seen=//h1"), 1);
-    }
+    // ==== YOURS (no-error-page-h1): the error-page type is taken out ====
+    // ==== END YOURS (no-error-page-h1) ====
 
     @Test
     @Tag("seo")
@@ -195,12 +189,12 @@ class SiteTest extends BaseTest {
         titles.add(page.title());
         new ExploreScriptsReduckPage(page).open("discord.com", "send_dm");
         titles.add(page.title());
-        new ExploreScriptsReduckPlatformPage(page).open();
-        titles.add(page.title());
+        // ==== YOURS (no-error-page-titles): the error-page type is taken out ====
         Checks.allDifferent("page types' titles",
                 List.of("HomePage", "UseCasePage", "PrivacyPolicyPage", "ExploreScriptsPage", "PricingPage",
-                "FormPage", "UseCasesPage", "TermsOfServicePage", "BrowserAutomationPage", "ExploreScriptsReduckPage",
-                "ExploreScriptsReduckPlatformPage"), titles);
+                "FormPage", "UseCasesPage", "TermsOfServicePage", "BrowserAutomationPage", "ExploreScriptsReduckPage"),
+                titles);
+        // ==== END YOURS (no-error-page-titles) ====
     }
 
     @Test

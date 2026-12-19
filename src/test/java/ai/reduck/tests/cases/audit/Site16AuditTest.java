@@ -25,7 +25,7 @@ class Site16AuditTest {
     @Test
     @DisplayName("SITE-16 <a href=\"#signin\"> points to a part of the page that is not there (on 136 pages)")
     void site16_8e508fd5() {
-        boolean disabled = false;
+        boolean disabled = true; // a false finding: #signin opens the sign-in dialog (bugs/closed/SITE-16.md)
         assumeFalse(disabled, "This test is switched off (disabled = true).");
         Audit.item("SITE-16-8e508fd5", "<a href=\"#signin\">",
                 "SITE-16 <a href=\"#signin\"> points to a part of the page that is not there (on 136 pages)")

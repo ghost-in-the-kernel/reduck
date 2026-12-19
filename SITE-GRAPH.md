@@ -3,8 +3,8 @@
 
 https://reduck.ai as the crawl saw it: each box a kind of page (its class and address), each arrow a link
 between them. A solid arrow is followed by a navigation test; a dotted one is not, and why is below.
-Navigation tests follow 21 of 21 transitions (coverage: transitions);
-every kind of page is opened by its smoke test, 11 of 11.
+Navigation tests follow 20 of 20 transitions (coverage: transitions);
+every kind of page is opened by its smoke test, 10 of 10.
 
 ```mermaid
 flowchart LR
@@ -18,7 +18,6 @@ flowchart LR
   n7["TermsOfServicePage<br/>/terms-of-service"]
   n8["BrowserAutomationPage<br/>/browser-automation/*"]
   n9["ExploreScriptsReduckPage<br/>/explore/scripts/reduck/*/*"]
-  n10["ExploreScriptsReduckPlatformPage<br/>/explore/scripts/reduck/platform.openai.com/login_with_google"]
   n11(["/home<br/>not read"])
   n0 --> n1
   n1 --> n9
@@ -27,7 +26,6 @@ flowchart LR
   n6 --> n1
   n8 --> n1
   n9 --> n9
-  n9 --> n10
   menu{{"Header and footer: on every page"}}
   menu --> n3
   menu --> n4

@@ -11,7 +11,7 @@ Filed from the crawl of 2026-12-19, by Suite Builder: a finding about the site, 
 
 **Where:**
 
-- https://reduck.ai/explore?host=reddit.com: 301 to /explore/scripts
+- https://reduck.ai/use-cases/automate-reddit, the "catalogue" link to /explore?host=reddit.com: 301 to /explore/scripts?host=reddit.com
 
 ## Items expected open
 

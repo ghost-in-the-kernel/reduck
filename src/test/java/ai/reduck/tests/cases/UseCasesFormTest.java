@@ -38,16 +38,14 @@ class UseCasesFormTest extends BaseTest {
     }
 
     // ==== YOURS (tests): safe to edit; kept once you change it, updated until then ==== default 6c723631
-    // You write the test of what happens after Send.
-    // Run that test against a test copy of the site (-DbaseUrl=https://staging...). For example:
+    // The form on UseCasesPage is its search box. The next test to write is what a search shows. For example:
     //
     // @Test
-    // @DisplayName("Sending the form says thank you")
-    // void sendingTheFormSaysThankYou() {
+    // @DisplayName("Searching for linkedin shows the LinkedIn use cases")
+    // void searchingShowsMatchingUseCases() {
     //     UseCasesPage here = new UseCasesPage(page).open();
-    //     here.execute().fillForm(UseCasesForm.sample());
-    //     here.click().send();
-    //     here.verify().showsText("Thank you");
+    //     here.enter().searchByUseCase("linkedin");
+    //     here.verify().showsText("LinkedIn lead generation");
     // }
     // ==== END YOURS (tests) ====
 }

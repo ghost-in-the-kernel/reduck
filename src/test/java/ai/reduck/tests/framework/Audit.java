@@ -26,15 +26,15 @@ import org.opentest4j.TestAbortedException;
  * again after it was accepted, or a check that could not run. An audit test is never tried twice.
  */
 public final class Audit {
-    /** The statuses that a broken link returns, as ranges. They come from the Suite IR. */
+    // ==== YOURS (wording-broken): the comment below names the tool ====
+    /** The statuses that a broken link returns, as ranges. They come from Suite Builder. */
+    // ==== END YOURS (wording-broken) ====
     static final int[][] BROKEN = { {402, 402}, {404, 404}, {406, 406}, {409, 428}, {430, 450}, {452, 498},
             {500, 599} };
     /** The audit's findings that no test checks again, each with the reason. The run's last lines count them. */
-    static final List<List<String>> UNCHECKED = List.of(
-            List.of("SITE-20",
-                    "none of its lines is one a test can ask again as the crawl saw it (a request the browser refused, "
-                    + "words cut short): read it in the audit"),
-            List.of("SITE-40", "unconfirmed, and of another site or of no known source"));
+    // ==== YOURS (unchecked-findings): SITE-20 and SITE-40 left the audit as false findings ====
+    static final List<List<String>> UNCHECKED = List.of();
+    // ==== END YOURS (unchecked-findings) ====
     /**
      * The first line of a bug that Suite Builder filed. A file without this line was written by a user, and its items
      * are expected to be open.

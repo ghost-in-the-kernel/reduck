@@ -116,7 +116,7 @@ Each package's `package-info.java` says what belongs in it: `core/` the library,
 
 The pages the crawl read (crawl/pages/) are committed with this suite (pages mode `all`, the default). To keep them off git, rebuild with `suite build reduck-ai-tests --crawl-pages local`, or `suite build reduck-ai-tests --crawl-pages public-only` to commit only the pages read signed out.
 
-Page types found (11):
+Page types found (10):
 
 | Class | Kind | URL |
 | --- | --- | --- |
@@ -129,8 +129,7 @@ Page types found (11):
 | `UseCasesPage` | one-off | `/use-cases` |
 | `TermsOfServicePage` | one-off | `/terms-of-service` |
 | `BrowserAutomationPage` | family, ~5 pages | `/browser-automation/*` |
-| `ExploreScriptsReduckPage` | family, ~153 pages | `/explore/scripts/reduck/*/*`, `/explore/scripts/reduck/luma.com/*` |
-| `ExploreScriptsReduckPlatformPage` | one-off | `/explore/scripts/reduck/platform.openai.com/login_with_google` |
+| `ExploreScriptsReduckPage` | family, ~3,700 pages (153 seen by the crawl) | `/explore/scripts/reduck/*/*` |
 
 Tests read like this:
 
@@ -184,7 +183,7 @@ Left as they are, a rebuild brings the newer crawl's versions; changed, yours ar
 
 ## Write a test
 
-The worked example in this suite is `src/test/java/ai/reduck/tests/cases/UseCasesFormTest.java`, a test of UseCasesPage, chosen because its form has the fewest fields of any page's. Open it beside `src/main/java/ai/reduck/tests/pages/usecases/`: it opens UseCasesPage, fills it through `execute().fillForm(...)` with test data you can change, and checks each field holds what was typed. Nothing is sent: what happens after Send is the one thing left, and its YOURS block shows the lines to add.
+The worked example in this suite is `src/test/java/ai/reduck/tests/cases/UseCasesFormTest.java`, a test of the search box on UseCasesPage (the use-case search). Open it beside `src/main/java/ai/reduck/tests/pages/usecases/`: it opens UseCasesPage, types a search term through `execute().fillForm(...)` with test data you can change, and checks the box holds what was typed. What the search then shows is the next test to write, and its YOURS block shows the lines to add.
 
 A test of your own is a class in `cases/` that extends `BaseTest`, with JUnit's assertions if you
 like: `import ai.reduck.tests.framework.BaseTest;` (it is in `framework/`, with what else the tests stand on). The

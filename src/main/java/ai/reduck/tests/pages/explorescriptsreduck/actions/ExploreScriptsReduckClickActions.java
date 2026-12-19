@@ -8,7 +8,8 @@ import ai.reduck.tests.core.StepLog;
 import ai.reduck.tests.core.UserActions;
 import ai.reduck.tests.pages.explorescriptsreduck.ExploreScriptsReduckElements;
 import ai.reduck.tests.pages.explorescriptsreduck.ExploreScriptsReduckPage;
-import ai.reduck.tests.pages.explorescriptsreduck2.ExploreScriptsReduckPlatformPage;
+// ==== YOURS (no-error-page-import): the error-page type is taken out ====
+// ==== END YOURS (no-error-page-import) ====
 import com.microsoft.playwright.Page;
 // ==== YOURS (imports): safe to edit; regenerating keeps what is between these lines ====
 // ==== END YOURS (imports) ====
@@ -42,14 +43,8 @@ public class ExploreScriptsReduckClickActions {
         return new ExploreScriptsReduckPage(next).get();
     }
 
-    /**
-     * Clicks the link to ExploreScriptsReduckPlatformPage (platform.openai.com OpenAI Platform login (Google SSO) Log
-     * into the OpenAI API …) and waits for it.
-     */
-    public ExploreScriptsReduckPlatformPage goToExploreScriptsReduckPlatform() {
-        UserActions.click(page, ExploreScriptsReduckElements.EXPLORE_SCRIPTS_REDUCK_PLATFORM_LINK);
-        return new ExploreScriptsReduckPlatformPage(page).get();
-    }
+    // ==== YOURS (no-error-page-click): the error-page type is taken out ====
+    // ==== END YOURS (no-error-page-click) ====
 
     /**
      * Clicks the button "Close the announcement". The crawl did not see where it leads, so this method returns this

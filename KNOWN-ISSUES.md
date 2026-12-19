@@ -8,21 +8,13 @@ its job: do not change the test to make it pass. Report the finding, and note it
 
 ## Found by the crawl
 
-### MAJOR SITE-07: 1 link or button on 73 pages has nothing for a screen reader to say
+### MAJOR SITE-07: The List / Code view toggles on every script page have nothing for a screen reader to say
 
 **Why it matters:** A blind visitor hears only "link" or "button", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 (Name, Role, Value), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.
 
-**Likely fix:** Give each one words: visible text, an aria-label, or an alt on the image inside it (an icon link to a cart: aria-label="Cart").
+**Likely fix:** Give each toggle a name and its state: `aria-label="List view"` and `aria-label="Code view"`, with `aria-pressed="true"` on the one that is selected.
 
-- /explore/scripts/reduck/discord.com/send_dm: `<button type="button">`, on 73 pages: /explore/scripts/reduck/discord.com/send_dm, /explore/scripts/reduck/linkedin.com/get_company_info, /explore/scripts/reduck/discord.com/whoami and 70 more
-
-### MAJOR SITE-20: 1 script, style sheet or data request on 1 page failed to load
-
-**Why it matters:** A script or style sheet that does not load leaves part of the page unstyled or not working: a menu that does not open, a button that does nothing, a list that never fills. Visitors see it; nothing tells the site's owner.
-
-**Likely fix:** Point each at a file that exists (a path changed in a release is the usual cause), or remove the reference.
-
-- /explore/scripts/reduck/platform.openai.com/login_with_google: /_app/immutable/chunks/B86PF-yR.js (ERR_QUIC_PROTOCOL_ERROR)
+- /explore/scripts/reduck/*/*: the two icon-only toggle buttons beside the "Inputs" and "Outputs" headings (`<button type="button">` holding only an `aria-hidden` list or code icon), 4 on each page, on all 73 script pages read (e.g. /explore/scripts/reduck/discord.com/send_dm)
 
 ### MINOR SITE-41: 2 form fields on 2 pages have no visible label, only a placeholder
 
@@ -39,44 +31,20 @@ its job: do not change the test to make it pass. Report the finding, and note it
 
 **Likely fix:** Link to each page's final address (with or without its trailing slash, as the server serves it).
 
-- /explore?host=reddit.com: 301 to /explore/scripts
+- /use-cases/automate-reddit, the "catalogue" link to /explore?host=reddit.com: 301 to /explore/scripts?host=reddit.com
 
-### MINOR SITE-16: 1 link on 136 pages points to a part of the page that is not there
+### INFO SITE-24: Content-Security-Policy is sent in report-only mode, not enforced
 
-**Why it matters:** A visitor clicks and nothing happens: the link names a #part no element on the page has.
+**Why it matters:** A Content-Security-Policy limits which scripts a page may run, so a script slipped into a page cannot run. Sent as report-only, the browser reports what the policy would block and blocks nothing. The site already sends a full policy this way: it looks part-way through rolling one out.
 
-**Likely fix:** Give the part it means the id the link names, or point the link at the right one.
+**Likely fix:** Once the reports are clean, send the same policy under the name `Content-Security-Policy`.
 
-- /: `<a href="#signin">`, on every page but /form, /explore/scripts/reduck/platform.openai.com/login_with_google
-
-### MINOR SITE-17: 1 page has no description for search results
-
-**Why it matters:** Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.
-
-**Likely fix:** Give each page a `<meta name="description">` of a sentence or two saying what it offers.
-
-- /explore/scripts/reduck/platform.openai.com/login_with_google: no meta description
-
-### MINOR SITE-24: 1 security header no page sends: unconfirmed (what every free site checker reports)
-
-**Why it matters:** Each header closes off one way the site could be misused (a script slipped in). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.
-
-**Likely fix:** Add the missing header in the web server or the CDN (one setting each).
-
-- no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)
-
-### INFO SITE-40: 3 errors came from a source the crawl could not tell on 1 page, as seen by an automated visitor: unconfirmed (no script was named as their source); check in a browser
-
-**Why it matters:** An error whose stack names no script cannot be traced to the site or to another site: "A network error occurred." is the browser's own word for a request that failed, and the crawler blocks fonts, video and ad hosts, and meets bot challenges, that a person's browser does not, so it is not said as the site's.
-
-**Likely fix:** Open the page in an ordinary browser with the developer tools' network tab and console. If the request fails there too, check the embed's address and the account with that service, or remove the embed. An error that shows in the console there too names its script there: fix it at that line.
-
-- /explore/scripts/reduck/platform.openai.com/login_with_google: 3 errors of no known source: Failed to fetch dynamically imported module: https://reduck.ai/_app/immutable/nodes/0.c0G-O3M_.js, Failed to fetch dynamically imported module: https://reduck.ai/_app/immutable/nodes/1.5AB6-JR7.js
+- every page sends `Content-Security-Policy-Report-Only` (a nonce-based policy reporting to /api/csp-report) but no enforcing `Content-Security-Policy`; once the reports are clean, switching the header name enforces it.
 
 ### Also from the crawl
 
-- https://reduck.ai/home: redirects to a URL that robots.txt disallows.
-- https://reduck.ai/explore?host=reddit.com: duplicate of https://reduck.ai/explore/scripts.
+- https://reduck.ai/home: the sign-in gate (302 to /signin, which robots.txt keeps crawlers out of); by design, not a defect.
+- https://reduck.ai/explore?host=reddit.com: the reddit-filtered view of https://reduck.ai/explore/scripts.
 - `Get started for free` (/home) in the header: the crawl did not read that page, so its test checks only that it loads.
 
 ## Found in test runs

@@ -22,8 +22,8 @@ public final class UrlPaths {
 
     public static final String TERMS_OF_SERVICE = "/terms-of-service";
 
-    public static final String EXPLORE_SCRIPTS_REDUCK_PLATFORM =
-            "/explore/scripts/reduck/platform.openai.com/login_with_google";
+    // ==== YOURS (no-error-page-path): the error-page type is taken out ====
+    // ==== END YOURS (no-error-page-path) ====
 
     /** /use-cases/* */
     public static String useCase(String name) {

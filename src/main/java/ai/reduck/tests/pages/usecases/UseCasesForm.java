@@ -18,8 +18,10 @@ public record UseCasesForm(String searchByUseCase) {
      * by its name, on the command line (-DsearchByUseCase=...) or in suite.properties.
      */
     public static UseCasesForm sample() {
+        // ==== YOURS (search-sample): a search term in place of an address ====
         return new UseCasesForm(
-                SiteConfig.value("searchByUseCase", "https://example.com"));
+                SiteConfig.value("searchByUseCase", "linkedin"));
+        // ==== END YOURS (search-sample) ====
     }
 
     /** A copy of this UseCasesForm with this searchByUseCase in place of its own. */

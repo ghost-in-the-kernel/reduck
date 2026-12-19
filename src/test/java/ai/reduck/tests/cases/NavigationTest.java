@@ -190,14 +190,6 @@ class NavigationTest extends BaseTest {
                 .isLoaded();
     }
 
-    @Test
-    @DisplayName(
-            "/explore/scripts/reduck/platform.openai.com/list_invoices -> "
-            + "/explore/scripts/reduck/platform.openai.com/login_with_google lands on ExploreScriptsReduckPlatformPage")
-    void exploreScriptsReduckLinksToExploreScriptsReduckPlatform() {
-        boolean disabled = false;
-        assumeFalse(disabled, "This test is switched off (disabled = true).");
-        new ExploreScriptsReduckPage(page).open("platform.openai.com", "list_invoices").click()
-                .goToExploreScriptsReduckPlatform().verify().isLoaded();
-    }
+    // ==== YOURS (no-error-page-navigation): the error-page type is taken out ====
+    // ==== END YOURS (no-error-page-navigation) ====
 }

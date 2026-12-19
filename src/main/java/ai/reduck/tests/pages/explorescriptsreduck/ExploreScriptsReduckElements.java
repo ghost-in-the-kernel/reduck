@@ -49,15 +49,8 @@ public enum ExploreScriptsReduckElements implements PageElement {
     MAIN_REGION(page -> page.locator("seen=//main | //*[@role='main'] >> visible=true").first(), "the main region"),
 
     // Links to other pages, found by the crawl.
-    /**
-     * The link "platform.openai.com OpenAI Platform login (Google SSO) Log into the OpenAI API …" (href
-     * /explore/scripts/reduck/platform.openai.com/login_with_google) to ExploreScriptsReduckPlatformPage. The crawl saw
-     * it on /explore/scripts/reduck/platform.openai.com/list_invoices.
-     */
-    EXPLORE_SCRIPTS_REDUCK_PLATFORM_LINK(
-            page -> page.locator(
-            "seen=//a[@href='/explore/scripts/reduck/platform.openai.com/login_with_google'] >> visible=true").first(),
-            "\"platform.openai.com OpenAI Platform login (Google SSO) Log into the OpenAI API …\""),
+    // ==== YOURS (no-error-page-link): the error-page type is taken out ====
+    // ==== END YOURS (no-error-page-link) ====
 
     // In the page. The crawl found the controls below but did not type, click or send anything.
     /** The button "Close the announcement". The crawl saw it on /explore/scripts/reduck/discord.com/send_dm. */

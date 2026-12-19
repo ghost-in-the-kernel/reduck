@@ -2,7 +2,7 @@
 
 138 pages of `https://reduck.ai`, read on 2026-12-19 by Suite Builder's crawler in a real browser, logged out, as a first-time visitor sees them. Nothing was sent, bought or signed in to. This review reads the public site as it is served. It also observes the site's own security guards, as a visitor's browser sees them. It sends nothing and attacks nothing.
 
-**2 major, 4 minor.** Not counted above: 1 minor and 1 info findings marked unconfirmed \(SITE-24, SITE-40\), listed last \(security headers: what every free site checker reports; other sites may turn an automated visitor away\). Major: lets a visitor or a search engine down now. Minor: worth fixing. Info: said for the record; counts against nothing. Each finding lists every page the read saw it on; the read is a sample of a big site, so a finding can reach further than it lists.
+**1 major, 2 minor.** Also 1 info finding \(SITE-24\), listed last. Major: lets a visitor or a search engine down now. Minor: worth fixing. Info: said for the record; counts against nothing. Each finding lists every page the read saw it on; the read is a sample of a big site, so a finding can reach further than it lists.
 
 ## What this review checked
 
@@ -66,7 +66,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 ## What the crawl saw of the sitemap
 
-The sitemap lists 3889 addresses. 564 addresses of them were not linked from any page the crawl read. By kind of address, the most unseen first:
+The sitemap lists 3,889 addresses. 3,542 of them were neither read nor linked from any page the crawl read \(757 kinds of address\); the 20 kinds with the most unseen, first:
 
 - `/explore/scripts/reduck/linkedin.com/*` 101 listed, 3 read, 22 linked but not read, 76 not seen; e.g. `/explore/scripts/reduck/linkedin.com/search_jobs`, `/explore/scripts/reduck/linkedin.com/get_logo`, `/explore/scripts/reduck/linkedin.com/archive_conversation`, `/explore/scripts/reduck/linkedin.com/connect`, `/explore/scripts/reduck/linkedin.com/get_feed_posts`
 - `/explore/scripts/reduck/slack.com/*` 64 listed, 0 read, 1 linked but not read, 63 not seen; e.g. `/explore/scripts/reduck/slack.com/edit_message`, `/explore/scripts/reduck/slack.com/add_bookmark`, `/explore/scripts/reduck/slack.com/unpin_message`, `/explore/scripts/reduck/slack.com/pin_message`, `/explore/scripts/reduck/slack.com/unstar_message`
@@ -91,31 +91,18 @@ The sitemap lists 3889 addresses. 564 addresses of them were not linked from any
 
 A page that no page links to may be one the site stopped linking to on purpose and still hosts: it is counted here, never read. Open a few by hand to see if they belong in the tests. A page linked but not read was left by the page limit or because its kind had enough samples; a crawl with a higher page limit reads more.
 
-## Major · SITE-07: 1 link or button on 73 pages has nothing for a screen reader to say
+## Major · SITE-07: The List / Code view toggles on every script page have nothing for a screen reader to say
 
 **Why it matters.** A blind visitor hears only "link" or "button", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 \(Name, Role, Value\), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.
 
-**Likely fix.** Give each one words: visible text, an aria-label, or an alt on the image inside it \(an icon link to a cart: aria-label="Cart"\).
+**Likely fix.** Give each toggle a name and its state: `aria-label="List view"` and `aria-label="Code view"`, with `aria-pressed="true"` on the one that is selected.
 
 <details open>
-<summary>1 link or button</summary>
+<summary>2 toggle buttons, twice on each page</summary>
 
-- `/explore/scripts/reduck/discord.com/send_dm` \`\<button type="button"\>\`, on 73 pages: /explore/scripts/reduck/discord.com/send\_dm, /explore/scripts/reduck/linkedin.com/get\_company\_info, /explore/scripts/reduck/discord.com/whoami and 70 more
+- `/explore/scripts/reduck/*/*`: the two icon-only toggle buttons beside the "Inputs" and "Outputs" headings \(`<button type="button">` holding only an `aria-hidden` list or code icon\), on all 73 script pages read \(e.g. /explore/scripts/reduck/discord.com/send\_dm\)
 
-Each line stands for every one alike on a page: /explore/scripts/reduck/discord.com/send\_dm has 4 like the one listed; /explore/scripts/reduck/linkedin.com/get\_company\_info has 4 like the one listed; /explore/scripts/reduck/discord.com/whoami has 4 like the one listed; and 70 more pages.
-
-</details>
-
-## Major · SITE-20: 1 script, style sheet or data request on 1 page failed to load
-
-**Why it matters.** A script or style sheet that does not load leaves part of the page unstyled or not working: a menu that does not open, a button that does nothing, a list that never fills. Visitors see it; nothing tells the site's owner.
-
-**Likely fix.** Point each at a file that exists \(a path changed in a release is the usual cause\), or remove the reference.
-
-<details open>
-<summary>1 script, style sheet or data request</summary>
-
-- `/explore/scripts/reduck/platform.openai.com/login_with_google` /\_app/immutable/chunks/B86PF-yR.js \(ERR\_QUIC\_PROTOCOL\_ERROR\)
+Each page has 4 of them: a List and a Code toggle for Inputs, and the same pair for Outputs.
 
 </details>
 
@@ -142,59 +129,20 @@ Each line stands for every one alike on a page: /explore/scripts/reduck/discord.
 <details open>
 <summary>1 link</summary>
 
-- `/explore?host=reddit.com` 301 to /explore/scripts
+- `/use-cases/automate-reddit`, the "catalogue" link to `/explore?host=reddit.com`: 301 to /explore/scripts?host=reddit.com
 
 </details>
 
-## Minor · SITE-16: 1 link on 136 pages points to a part of the page that is not there
+## Info · SITE-24: Content-Security-Policy is sent in report-only mode, not enforced
 
-**Why it matters.** A visitor clicks and nothing happens: the link names a \#part no element on the page has.
+**Why it matters.** A Content-Security-Policy limits which scripts a page may run, so a script slipped into a page cannot run. Sent as report-only, the browser reports what the policy would block and blocks nothing. The site already sends a full policy this way: it looks part-way through rolling one out.
 
-**Likely fix.** Give the part it means the id the link names, or point the link at the right one.
-
-<details open>
-<summary>1 link</summary>
-
-- `/` \`\<a href="\#signin"\>\`, on every page but /form, /explore/scripts/reduck/platform.openai.com/login\_with\_google
-
-</details>
-
-## Minor · SITE-17: 1 page has no description for search results
-
-**Why it matters.** Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.
-
-**Likely fix.** Give each page a \<meta name="description"\> of a sentence or two saying what it offers.
+**Likely fix.** Once the reports are clean, send the same policy under the name `Content-Security-Policy`.
 
 <details open>
-<summary>1 page</summary>
+<summary>1 header</summary>
 
-- `/explore/scripts/reduck/platform.openai.com/login_with_google` no meta description
-
-</details>
-
-## Minor · SITE-24: 1 security header no page sends: unconfirmed \(what every free site checker reports\)
-
-**Why it matters.** Each header closes off one way the site could be misused \(a script slipped in\). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.
-
-**Likely fix.** Add the missing header in the web server or the CDN \(one setting each\).
-
-<details open>
-<summary>1 missing header</summary>
-
-- no page of the site sends Content-Security-Policy \(without it, nothing limits which scripts a page may run\)
-
-</details>
-
-## Info · SITE-40: 3 errors came from a source the crawl could not tell on 1 page, as seen by an automated visitor: unconfirmed \(no script was named as their source\); check in a browser
-
-**Why it matters.** An error whose stack names no script cannot be traced to the site or to another site: "A network error occurred." is the browser's own word for a request that failed, and the crawler blocks fonts, video and ad hosts, and meets bot challenges, that a person's browser does not, so it is not said as the site's.
-
-**Likely fix.** Open the page in an ordinary browser with the developer tools' network tab and console. If the request fails there too, check the embed's address and the account with that service, or remove the embed. An error that shows in the console there too names its script there: fix it at that line.
-
-<details open>
-<summary>1 page</summary>
-
-- `/explore/scripts/reduck/platform.openai.com/login_with_google` 3 errors of no known source: Failed to fetch dynamically imported module: `https://reduck.ai/_app/immutable/nodes/0.c0G-O3M_.js`, Failed to fetch dynamically imported module: `https://reduck.ai/_app/immutable/nodes/1.5AB6-JR7.js`
+- every page sends `Content-Security-Policy-Report-Only` \(a nonce-based policy reporting to /api/csp-report\) but no enforcing `Content-Security-Policy`; once the reports are clean, switching the header name enforces it.
 
 </details>
 

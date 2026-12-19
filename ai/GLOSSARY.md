@@ -34,7 +34,6 @@ to. From the crawl: the header and footer links, links between pages, and the pa
 | `Track your brand visibility in Claude and ChatGPT` | UseCasePage | `new HomePage(page).open().click().goToUseCase("track-brand-visibility-in-claude")`, or `new UseCasePage(page).open("track-brand-visibility-in-claude")` (a link on the start page) |
 | `Browse all scripts` | ExploreScriptsPage | `new ExploreScriptsPage(page).open()` (a link on the start page) |
 | `Contact us` | FormPage | `new FormPage(page).open()` (a link on the start page) |
-| `platform.openai.com OpenAI Platform login (Google SSO) Log into the OpenAI API …` | ExploreScriptsReduckPlatformPage | `new ExploreScriptsReduckPage(page).open("platform.openai.com", "list_invoices").click().goToExploreScriptsReduckPlatform()` |
 | Home | HomePage | `new HomePage(page).open()` |
 | Use Case | UseCasePage | `new UseCasePage(page).open("track-brand-visibility-in-claude")` |
 | Privacy Policy | PrivacyPolicyPage | `new PrivacyPolicyPage(page).open()` |
@@ -45,7 +44,6 @@ to. From the crawl: the header and footer links, links between pages, and the pa
 | Terms Of Service | TermsOfServicePage | `new TermsOfServicePage(page).open()` |
 | Browser Automation | BrowserAutomationPage | `new BrowserAutomationPage(page).open("claude")` |
 | Explore Scripts Reduck | ExploreScriptsReduckPage | `new ExploreScriptsReduckPage(page).open("discord.com", "send_dm")` |
-| Explore Scripts Reduck Platform | ExploreScriptsReduckPlatformPage | `new ExploreScriptsReduckPlatformPage(page).open()` |
 
 ## Your team's words
 

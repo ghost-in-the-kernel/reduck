@@ -27,7 +27,7 @@ class Site17AuditTest {
             "SITE-17 /explore/scripts/reduck/platform.openai.com/login_with_google has no description for search "
             + "results")
     void site17_77e6c3f6() {
-        boolean disabled = false;
+        boolean disabled = true; // a false finding: the page has its description (bugs/closed/SITE-17.md)
         assumeFalse(disabled, "This test is switched off (disabled = true).");
         Audit.item("SITE-17-77e6c3f6", "/explore/scripts/reduck/platform.openai.com/login_with_google",
                 "SITE-17 /explore/scripts/reduck/platform.openai.com/login_with_google has no description for search "

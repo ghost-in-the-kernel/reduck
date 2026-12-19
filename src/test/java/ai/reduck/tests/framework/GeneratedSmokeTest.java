@@ -12,7 +12,8 @@ import ai.reduck.tests.core.SiteConfig;
 import ai.reduck.tests.pages.browserautomation.BrowserAutomationPage;
 import ai.reduck.tests.pages.explorescripts.ExploreScriptsPage;
 import ai.reduck.tests.pages.explorescriptsreduck.ExploreScriptsReduckPage;
-import ai.reduck.tests.pages.explorescriptsreduck2.ExploreScriptsReduckPlatformPage;
+// ==== YOURS (no-error-page-import): the error-page type is taken out ====
+// ==== END YOURS (no-error-page-import) ====
 import ai.reduck.tests.pages.form.FormElements;
 import ai.reduck.tests.pages.form.FormPage;
 import ai.reduck.tests.pages.home.HomePage;
@@ -135,14 +136,8 @@ public abstract class GeneratedSmokeTest extends BaseTest {
         new ExploreScriptsReduckPage(page).open(example.name(), example.name2()).verify().sectionHeadingsVisible();
     }
 
-    @Test
-    @DisplayName(
-            "ExploreScriptsReduckPlatformPage loads (/explore/scripts/reduck/platform.openai.com/login_with_google)")
-    protected void exploreScriptsReduckPlatformPageLoads() {
-        boolean disabled = false;
-        assumeFalse(disabled, "This test is switched off (disabled = true).");
-        new ExploreScriptsReduckPlatformPage(page).open().verify().sectionHeadingsVisible();
-    }
+    // ==== YOURS (no-error-page-smoke): the error-page type is taken out ====
+    // ==== END YOURS (no-error-page-smoke) ====
 
     @Test
     @DisplayName("FormPage: an unnamed form is there and empty, and will not be sent empty (nothing is sent)")

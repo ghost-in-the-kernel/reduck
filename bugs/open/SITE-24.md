@@ -1,17 +1,17 @@
 <!-- Filed by Suite Builder: a system bug. To close it yourself, move this file to bugs/closed/. -->
-# SITE-24: 1 security header no page sends: unconfirmed (what every free site checker reports)
+# SITE-24: Content-Security-Policy is sent in report-only mode, not enforced
 
 Filed from the crawl of 2026-12-19, by Suite Builder: a finding about the site, not the suite (KNOWN-ISSUES.md has it in full).
 
 **What it blocks:** No test of the regular run trips on it: the audit tests re-check each item.
 
-**Why it matters:** Each header closes off one way the site could be misused (a script slipped in). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.
+**Why it matters:** A Content-Security-Policy limits which scripts a page may run, so a script slipped into a page cannot run. Sent as report-only, the browser reports what the policy would block and blocks nothing. The site already sends a full policy this way: it looks part-way through rolling one out.
 
-**Likely fix:** Add the missing header in the web server or the CDN (one setting each).
+**Likely fix:** Once the reports are clean, send the same policy under the name `Content-Security-Policy`.
 
 **Where:**
 
-- no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)
+- every page sends `Content-Security-Policy-Report-Only` (a nonce-based policy reporting to /api/csp-report) but no enforcing `Content-Security-Policy`; once the reports are clean, switching the header name enforces it.
 
 ## Items expected open
 
